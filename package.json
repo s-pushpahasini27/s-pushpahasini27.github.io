@@ -1,0 +1,21 @@
+{
+  "name": "hasini-creative-portfolio",
+  "private": true,
+  "scripts": {
+    "start": "http-server . -a 127.0.0.1 -p 4173 -c-1",
+    "test": "node tests/check.cjs"
+  },
+  "devDependencies": {
+    "@fontsource-variable/outfit": "^6.0.0",
+    "@fontsource/alfa-slab-one": "^6.0.0",
+    "@fontsource/anton": "^6.0.0",
+    "@fontsource/bowlby-one-sc": "^6.0.0",
+    "@fontsource/caveat": "^6.0.0",
+    "@fontsource/kirang-haerang": "^6.0.0",
+    "@fontsource/permanent-marker": "^6.0.0",
+    "@fontsource/schoolbell": "^6.0.0",
+    "@fontsource/yellowtail": "^6.0.0",
+    "http-server": "^14.1.1",
+    "playwright-core": "^1.66.1"
+  }
+}
